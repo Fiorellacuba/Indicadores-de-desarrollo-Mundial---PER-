@@ -76,17 +76,3 @@ pandemia demostró que ese avance era frágil y que su deuda pendiente
 sigue siendo la igualdad laboral de las mujeres. Además, su población
 envejece, por lo que la ventaja de tener mucha población en edad de
 trabajar no durará siempre.
-
-## Limitaciones
-
-- El PIB está expresado en dólares corrientes, por lo que su aumento
-  incluye inflación y variaciones del tipo de cambio, no solo
-  crecimiento real.
-- La tasa bruta de matriculación puede superar el 100% porque incluye
-  alumnado con edad superior a la oficial.
-- La alfabetización de adultos solo tiene datos en 10 de los 20 años.
-- Las relaciones observadas entre variables son correlaciones, no
-  demuestran causalidad.
-- `notebook.ipynb` — análisis completo con consultas SQL y gráficos
-- `data/` — dataset utilizado
-- `README.md` — este archivo
